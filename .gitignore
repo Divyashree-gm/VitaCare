@@ -1,0 +1,11 @@
+# Private values. Copy the matching *.example.h file and fill it in locally.
+secrets.h
+cards.h
+
+# Build output
+build/
+*.hex
+*.elf
+*.bin
+.vscode/
+.DS_Store
